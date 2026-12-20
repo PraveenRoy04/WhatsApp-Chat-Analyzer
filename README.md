@@ -1,79 +1,83 @@
-# 📜 WhatsApp Chat Analyzer
+# ChatLens: WhatsApp Chat Insights
 
-## 📌 Overview
-The **WhatsApp Chat Analyzer** is a Streamlit-based web application that provides deep insights into WhatsApp chat data. Users can upload a chat file, analyze message statistics, activity trends, and even visualize common words and emoji usage. 📊  
+Upload an exported WhatsApp chat and see how a group really talks: who keeps the conversation going, who replies to whom and how fast, when the group is most active, and what people talk about. Everything runs **on your own computer**, so the chat is never uploaded anywhere.
 
-## 🚀 Features
-- 📁 Upload WhatsApp chat text files for analysis  
-- 📊 Generate statistics (messages, words, media, and links count)  
-- 📆 View monthly and daily activity trends  
-- 📅 Weekly activity heatmaps  
-- 🔥 Identify the most active users in a group chat  
-- ☁️ WordCloud and common words visualization  
-- 😀 Emoji usage analysis  
+![ChatLens overview](docs/screenshot.jpg)
 
-## 📂 Folder Structure
-```
-WhatsAppChatAnalyzer/
-│── app.py                    # Main Streamlit app
-│── helper.py                  # Helper functions for data processing
-│── preprocessor.py            # Data cleaning and preprocessing
-│── requirements.txt           # Dependencies
-│── stop_hinglish.txt          # Stopwords for text processing
-│── testing.py                 # Test script
-│── .devcontainer/             # VS Code dev container configuration
-│── __pycache__/               # Compiled Python files
-```
+## What it shows
 
-## ⚡ Installation
+| Tab | Insights |
+|---|---|
+| **Overview cards** | messages and words, active days, **longest daily streak**, number of conversations, typical reply time, busiest day |
+| **👥 People** | a card per person with **badges** (Conversation starter, Fastest replier, Storyteller, Night owl, Emoji champion, Media sharer), weekly activity per person, share of messages, a full comparison table |
+| **🕒 Rhythm** | weekday × hour heatmap, activity by hour, daily messages with a 7-day average (for everyone or one person) |
+| **💬 Conversations** | the chat split into separate **conversations**, a **who-replies-to-whom** matrix, who starts conversations, how fast each person replies |
+| **🔤 Language** | top words, **repeated two-word phrases**, top emojis (for everyone or one person) |
+| **📄 Data** | the parsed messages and a CSV download of per-person stats |
 
-### 📥 Clone this repository
-```sh
-https://github.com/AIvirus/WhatsApp-Chat-Analyzer.git
+The sidebar has these options:
+- **Hide real names:** shows Person A, Person B, … so you can share screenshots safely.
+- **Conversation gap:** sets how much silence starts a new conversation.
+- **Period:** picks a date range.
+
+![Conversations tab](docs/conversations.jpg)
+
+### How the numbers are worked out
+
+- **Conversation:** a run of messages with no silence longer than the chosen gap (60 minutes by default).
+- **Reply:** a message sent right after someone *else's* message in the same conversation. The reply time is the gap between the two.
+- **Typical reply time:** the median, so one late answer doesn't distort it.
+- **Words:** common filler words (English and romanised Hindi, like *the, and, hai, kya*), links and numbers are left out.
+- **Message types:** messages are labelled as text, media, deleted or system notices (for example "Asha added Ravi"). System notices are left out of every statistic.
+
+## Quick start
+
+```bash
+git clone https://github.com/PraveenRoy04/WhatsApp-Chat-Analyzer.git
 cd WhatsApp-Chat-Analyzer
-```
-
-### 📦 Install dependencies
-```sh
+python -m venv .venv
+# Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
-```
-
-## 🎯 Usage
-
-### ▶️ Run the Application
-```sh
 streamlit run app.py
 ```
 
-### 📤 Upload a WhatsApp Chat File
-1. Export a chat from WhatsApp (without media).  
-2. Upload the exported `.txt` file in the sidebar.  
-3. Click "Show Analysis" to generate insights.  
+The app opens at <http://localhost:8501> with a **fictional sample chat** loaded, so you can explore it straight away.
 
-## 📊 Analysis Features
+### Use your own chat
 
-### 📌 Message Statistics
-- 📝 **Total messages**  
-- 🔤 **Total words**  
-- 🖼 **Media files shared**  
-- 🔗 **Links shared**  
+1. In WhatsApp, open the chat and choose **⋮ → More → Export chat → Without media** (iPhone: tap the chat name → **Export Chat**).
+2. Unzip the file if needed, and upload the `.txt` file in the sidebar.
 
-### 🗓 Time-based Analysis
-- 📆 **Monthly & Daily timeline**  
-- 📊 **Most active days & months**  
-- 📅 **Weekly activity heatmap**  
+ChatLens reads Android exports (12-hour and 24-hour clocks) and iPhone exports, including multi-line, edited, deleted and media messages.
 
-### 🔥 Most Active Users (Group Chats)
-- Identifies the most engaged members  
-- Displays activity distribution  
+## Run the tests
 
-### 🌟 WordCloud & Common Words
-- Shows the most frequently used words in chat  
+```bash
+pip install -r requirements-dev.txt
+pytest
+```
 
-### 😂 Emoji Analysis
-- Displays most used emojis and their frequency  
+## Project structure
 
-## ⚖️ License
-🔒 **All rights reserved by the author.**  
-- 📚 Free for educational and research purposes.  
-- 🚫 Commercial use requires permission.  
+```
+app.py                      # Streamlit interface
+chatlens/parser.py          # reads the export into a table (timestamp, author, text, kind, edited)
+chatlens/insights.py        # conversations, replies, people, badges, rhythm, language
+chatlens/text.py            # words, phrases, emojis, links
+scripts/make_sample_chat.py # generates the fictional sample chat
+tests/                      # pytest tests
+```
+
+## Privacy
+
+The app has no server-side storage and no tracking. Streamlit usage statistics are switched off in `.streamlit/config.toml`. The sample chat is generated by a script, and its people and messages are made up.
+
+## Tech stack
+
+Python · Streamlit · pandas · Plotly · emoji · pytest
+
+## License
+
+[PolyForm Noncommercial 1.0.0](LICENSE). Free to use, study and modify for learning and other non-commercial purposes. Commercial use is not allowed without permission.
+
+Made by [Praveen Roy](https://github.com/PraveenRoy04).

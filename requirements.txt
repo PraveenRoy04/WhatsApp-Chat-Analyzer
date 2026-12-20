@@ -1,9 +1,4 @@
-os
-emoji
-matplotlib
-opencv_python
-pandas
-seaborn
-streamlit
-urlextract
-wordcloud
+streamlit>=1.50
+pandas>=2.0
+plotly>=5.20
+emoji>=2.10

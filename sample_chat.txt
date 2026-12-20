@@ -1,0 +1,1070 @@
+06/01/2025, 08:10 - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them.
+06/01/2025, 08:12 - Asha created group "ML Study Group"
+06/01/2025, 08:12 - Asha added Ravi, Meera and Kabir
+06/01/2025, 21:11 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+06/01/2025, 21:13 - Asha: Who's free for a library session today? 📚
+06/01/2025, 21:15 - Asha: Sending the notes now 📎
+06/01/2025, 21:20 - Asha: Who's free for a library session today? 📚
+06/01/2025, 21:26 - Asha: Let's meet at the canteen at 5 😄
+06/01/2025, 21:42 - Kabir: <Media omitted>
+06/01/2025, 21:50 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk
+06/01/2025, 21:56 - Kabir: Anyone up?
+06/01/2025, 21:59 - Asha: Thank you so much 🙏
+06/01/2025, 22:13 - Meera: The project demo went really well, the panel liked the confusion matrix part
+06/01/2025, 22:17 - Kabir: This message was deleted
+07/01/2025, 19:14 - Kabir: Anyone up?
+07/01/2025, 19:24 - Kabir: <Media omitted>
+07/01/2025, 19:52 - Kabir: <Media omitted>
+07/01/2025, 19:52 - Ravi: Kal class hai kya?
+07/01/2025, 20:12 - Kabir: Anyone up?
+07/01/2025, 20:15 - Asha: Let's meet at the canteen at 5 😄
+07/01/2025, 20:16 - Ravi: On it
+07/01/2025, 20:17 - Ravi: Yes
+07/01/2025, 20:19 - Asha: Done with the ML assignment 🎉🎉
+07/01/2025, 20:31 - Kabir: <Media omitted>
+07/01/2025, 20:45 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+07/01/2025, 13:04 - Asha: Done with the ML assignment 🎉🎉
+07/01/2025, 13:06 - Ravi: Sounds good 👍 <This message was edited>
+07/01/2025, 13:36 - Kabir: Anyone up?
+07/01/2025, 13:36 - Ravi: Yes
+07/01/2025, 13:53 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+07/01/2025, 14:22 - Kabir: Anyone up?
+07/01/2025, 14:30 - Meera: The project demo went really well, the panel liked the confusion matrix part
+07/01/2025, 14:30 - Ravi: Yes
+07/01/2025, 14:59 - Kabir: This message was deleted <This message was edited>
+07/01/2025, 15:01 - Ravi: Kal class hai kya?
+07/01/2025, 15:04 - Asha: Let's meet at the canteen at 5 😄
+08/01/2025, 19:12 - Ravi: Which chapter?
+08/01/2025, 19:17 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam <This message was edited>
+08/01/2025, 19:19 - Ravi: Which chapter?
+08/01/2025, 19:26 - Meera: The project demo went really well, the panel liked the confusion matrix part
+08/01/2025, 19:32 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+08/01/2025, 19:37 - Asha: Sending the notes now 📎
+08/01/2025, 19:38 - Asha: Reminder: viva on Monday 😬
+08/01/2025, 23:58 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+09/01/2025, 00:04 - Asha: Thank you so much 🙏 <This message was edited>
+09/01/2025, 00:16 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check? <This message was edited>
+09/01/2025, 00:19 - Asha: Sending the notes now 📎 <This message was edited>
+09/01/2025, 00:38 - Kabir: <Media omitted>
+09/01/2025, 00:38 - Ravi: Sounds good 👍
+09/01/2025, 00:57 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+09/01/2025, 18:52 - Asha: Let's meet at the canteen at 5 😄
+09/01/2025, 18:54 - Ravi: Yes
+09/01/2025, 18:59 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+09/01/2025, 18:59 - Ravi: Sharing my screen in 2 min
+09/01/2025, 19:02 - Asha: Great work team 🔥
+09/01/2025, 19:03 - Asha: Done with the ML assignment 🎉🎉
+09/01/2025, 19:08 - Asha: Done with the ML assignment 🎉🎉
+09/01/2025, 09:04 - Asha: Let's meet at the canteen at 5 😄
+09/01/2025, 09:09 - Asha: Sending the notes now 📎
+09/01/2025, 09:09 - Ravi: Sounds good 👍
+09/01/2025, 09:15 - Asha: Done with the ML assignment 🎉🎉
+09/01/2025, 09:37 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk
+09/01/2025, 09:42 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+09/01/2025, 09:44 - Ravi: Sounds good 👍
+09/01/2025, 09:50 - Asha: Who's free for a library session today? 📚
+10/01/2025, 09:40 - Asha: Reminder: viva on Monday 😬
+10/01/2025, 09:41 - Asha: Great work team 🔥
+10/01/2025, 10:06 - Kabir: This message was deleted
+10/01/2025, 10:08 - Kabir: Still awake, finishing the report
+10/01/2025, 10:28 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk
+10/01/2025, 10:52 - Kabir: Anyone up?
+10/01/2025, 10:53 - Ravi: Sharing my screen in 2 min
+10/01/2025, 10:54 - Ravi: Yes
+10/01/2025, 11:00 - Asha: Who's free for a library session today? 📚
+10/01/2025, 11:25 - Kabir: Anyone up?
+10/01/2025, 11:28 - Asha: Let's meet at the canteen at 5 😄
+10/01/2025, 11:30 - Ravi: On it
+10/01/2025, 11:31 - Ravi: Yes
+11/01/2025, 18:18 - Ravi: Kal class hai kya?
+11/01/2025, 18:23 - Asha: Who's free for a library session today? 📚
+11/01/2025, 18:24 - Ravi: Sounds good 👍
+11/01/2025, 18:33 - Kabir: Haha 😂
+11/01/2025, 18:36 - Asha: Great work team 🔥 <This message was edited>
+11/01/2025, 09:17 - Asha: Reminder: viva on Monday 😬
+11/01/2025, 09:23 - Asha: Thank you so much 🙏
+11/01/2025, 09:23 - Ravi: Yes
+11/01/2025, 09:24 - Asha: Great work team 🔥
+11/01/2025, 09:39 - Meera: The project demo went really well, the panel liked the confusion matrix part
+11/01/2025, 09:44 - Asha: Sending the notes now 📎
+11/01/2025, 09:45 - Asha: Sending the notes now 📎
+11/01/2025, 20:38 - Meera: The project demo went really well, the panel liked the confusion matrix part
+11/01/2025, 20:38 - Ravi: Sharing my screen in 2 min
+11/01/2025, 20:40 - Ravi: On it
+11/01/2025, 20:59 - Kabir: <Media omitted>
+11/01/2025, 21:14 - Meera: The project demo went really well, the panel liked the confusion matrix part
+11/01/2025, 21:18 - Asha: Great work team 🔥
+11/01/2025, 21:18 - Ravi: Haan, 10 baje
+11/01/2025, 21:35 - Kabir: Still awake, finishing the report
+11/01/2025, 21:55 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+11/01/2025, 21:57 - Ravi: On it
+11/01/2025, 22:01 - Asha: Done with the ML assignment 🎉🎉
+11/01/2025, 22:02 - Asha: Who's free for a library session today? 📚
+11/01/2025, 22:07 - Asha: Great work team 🔥
+13/01/2025, 09:35 - Ravi: Haan, 10 baje
+13/01/2025, 09:49 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+13/01/2025, 09:49 - Ravi: Which chapter?
+13/01/2025, 09:55 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+13/01/2025, 10:03 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+13/01/2025, 10:25 - Kabir: Still awake, finishing the report
+13/01/2025, 10:49 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk
+13/01/2025, 13:06 - Asha: Let's meet at the canteen at 5 😄
+13/01/2025, 13:07 - Ravi: Sounds good 👍
+13/01/2025, 13:10 - Asha: Reminder: viva on Monday 😬 <This message was edited>
+13/01/2025, 13:10 - Ravi: On it
+13/01/2025, 13:12 - Asha: Reminder: viva on Monday 😬
+13/01/2025, 13:24 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+13/01/2025, 13:38 - Kabir: <Media omitted>
+13/01/2025, 13:57 - Kabir: Haha 😂
+13/01/2025, 13:57 - Ravi: Haan, 10 baje
+13/01/2025, 14:22 - Kabir: Still awake, finishing the report
+13/01/2025, 14:24 - Ravi: Count me in
+13/01/2025, 14:30 - Asha: Great work team 🔥
+14/01/2025, 21:05 - Asha: Thank you so much 🙏
+14/01/2025, 21:31 - Kabir: Haha 😂
+14/01/2025, 21:35 - Kabir: Still awake, finishing the report
+14/01/2025, 21:36 - Asha: Reminder: viva on Monday 😬
+14/01/2025, 21:59 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+14/01/2025, 22:03 - Asha: Morning all ☀️
+14/01/2025, 22:03 - Ravi: Sounds good 👍
+14/01/2025, 22:24 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk
+14/01/2025, 22:27 - Asha: Let's meet at the canteen at 5 😄
+14/01/2025, 22:29 - Kabir: Still awake, finishing the report
+14/01/2025, 22:34 - Asha: Done with the ML assignment 🎉🎉
+14/01/2025, 22:34 - Ravi: Sharing my screen in 2 min
+14/01/2025, 22:34 - Ravi: Haan, 10 baje
+15/01/2025, 18:00 - Ravi: On it
+15/01/2025, 18:07 - Kabir: Haha 😂
+15/01/2025, 18:07 - Ravi: Sharing my screen in 2 min
+15/01/2025, 18:20 - Meera: The project demo went really well, the panel liked the confusion matrix part
+15/01/2025, 18:27 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+15/01/2025, 18:38 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam <This message was edited>
+15/01/2025, 18:42 - Asha: Sending the notes now 📎
+15/01/2025, 18:48 - Asha: Let's meet at the canteen at 5 😄
+15/01/2025, 19:17 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk <This message was edited>
+15/01/2025, 19:19 - Asha: Sending the notes now 📎
+15/01/2025, 19:21 - Ravi: Which chapter? <This message was edited>
+15/01/2025, 19:28 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember <This message was edited>
+15/01/2025, 19:47 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+15/01/2025, 19:47 - Ravi: Sounds good 👍
+15/01/2025, 01:42 - Kabir: <Media omitted>
+15/01/2025, 02:11 - Kabir: Anyone up?
+15/01/2025, 02:16 - Asha: Reminder: viva on Monday 😬
+16/01/2025, 02:10 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk
+16/01/2025, 02:11 - Asha: Let's meet at the canteen at 5 😄
+16/01/2025, 02:15 - Asha: Great work team 🔥
+16/01/2025, 02:16 - Ravi: Yes
+16/01/2025, 02:35 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+16/01/2025, 02:41 - Asha: Who's free for a library session today? 📚
+16/01/2025, 02:43 - Asha: Let's meet at the canteen at 5 😄
+16/01/2025, 02:43 - Ravi: On it
+16/01/2025, 03:04 - Kabir: This message was deleted <This message was edited>
+16/01/2025, 03:05 - Ravi: On it
+17/01/2025, 19:14 - Ravi: On it
+17/01/2025, 19:24 - Kabir: Still awake, finishing the report
+17/01/2025, 19:26 - Ravi: Yes <This message was edited>
+17/01/2025, 19:41 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+17/01/2025, 19:44 - Asha: Reminder: viva on Monday 😬
+17/01/2025, 19:59 - Kabir: <Media omitted>
+17/01/2025, 20:01 - Ravi: Count me in
+17/01/2025, 20:02 - Ravi: Yes
+17/01/2025, 20:06 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+17/01/2025, 20:31 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+17/01/2025, 20:33 - Ravi: Sounds good 👍
+17/01/2025, 20:54 - Kabir: Still awake, finishing the report
+17/01/2025, 17:51 - Asha: Who's free for a library session today? 📚
+17/01/2025, 17:53 - Ravi: Haan, 10 baje
+17/01/2025, 18:06 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+17/01/2025, 18:08 - Ravi: Kal class hai kya?
+17/01/2025, 18:13 - Meera: The project demo went really well, the panel liked the confusion matrix part
+17/01/2025, 18:20 - Kabir: Anyone up?
+17/01/2025, 18:33 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check? <This message was edited>
+17/01/2025, 18:34 - Ravi: Sharing my screen in 2 min
+17/01/2025, 18:53 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+17/01/2025, 21:36 - Meera: The project demo went really well, the panel liked the confusion matrix part
+17/01/2025, 21:40 - Asha: Morning all ☀️
+17/01/2025, 21:44 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+17/01/2025, 21:44 - Ravi: Sounds good 👍
+17/01/2025, 21:47 - Asha: Reminder: viva on Monday 😬
+17/01/2025, 21:52 - Asha: Great work team 🔥
+18/01/2025, 08:52 - Asha: Great work team 🔥
+18/01/2025, 09:08 - Meera: The project demo went really well, the panel liked the confusion matrix part
+18/01/2025, 09:10 - Ravi: On it
+18/01/2025, 09:22 - Kabir: Anyone up? <This message was edited>
+20/01/2025, 17:43 - Ravi: On it
+20/01/2025, 17:46 - Asha: Who's free for a library session today? 📚
+20/01/2025, 18:02 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+20/01/2025, 18:08 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+20/01/2025, 18:10 - Asha: Let's meet at the canteen at 5 😄
+20/01/2025, 18:11 - Ravi: On it
+20/01/2025, 18:16 - Kabir: This message was deleted
+20/01/2025, 18:23 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+20/01/2025, 18:34 - Kabir: Anyone up?
+20/01/2025, 18:35 - Ravi: Which chapter?
+20/01/2025, 18:37 - Ravi: Sharing my screen in 2 min
+20/01/2025, 18:50 - Meera: The project demo went really well, the panel liked the confusion matrix part
+20/01/2025, 19:03 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+20/01/2025, 09:14 - Asha: Morning all ☀️
+20/01/2025, 09:16 - Asha: Reminder: viva on Monday 😬
+20/01/2025, 09:17 - Ravi: Which chapter?
+20/01/2025, 09:31 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+20/01/2025, 09:31 - Ravi: Yes
+20/01/2025, 09:35 - Asha: Morning all ☀️
+20/01/2025, 09:42 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+20/01/2025, 20:42 - Ravi: Which chapter?
+20/01/2025, 20:45 - Asha: Great work team 🔥
+20/01/2025, 20:49 - Asha: Sending the notes now 📎
+20/01/2025, 20:55 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+20/01/2025, 20:56 - Asha: Sending the notes now 📎
+20/01/2025, 21:04 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+20/01/2025, 21:05 - Ravi: Which chapter?
+20/01/2025, 21:09 - Asha: Done with the ML assignment 🎉🎉
+20/01/2025, 21:19 - Meera: The project demo went really well, the panel liked the confusion matrix part
+20/01/2025, 21:24 - Kabir: Haha 😂
+20/01/2025, 21:40 - Meera: The project demo went really well, the panel liked the confusion matrix part
+20/01/2025, 21:48 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk
+20/01/2025, 21:59 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+20/01/2025, 22:01 - Asha: Thank you so much 🙏
+21/01/2025, 08:59 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+21/01/2025, 08:59 - Ravi: Sharing my screen in 2 min
+21/01/2025, 09:01 - Ravi: Yes
+21/01/2025, 09:15 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+21/01/2025, 09:15 - Ravi: On it
+21/01/2025, 09:16 - Asha: Sending the notes now 📎
+21/01/2025, 09:17 - Ravi: Count me in
+21/01/2025, 09:34 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+21/01/2025, 09:37 - Asha: Who's free for a library session today? 📚
+21/01/2025, 09:41 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+22/01/2025, 20:07 - Ravi: Which chapter?
+22/01/2025, 20:16 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+22/01/2025, 20:17 - Asha: Let's meet at the canteen at 5 😄
+22/01/2025, 20:35 - Meera: The project demo went really well, the panel liked the confusion matrix part
+22/01/2025, 20:48 - Kabir: Anyone up?
+22/01/2025, 21:13 - Kabir: Still awake, finishing the report
+22/01/2025, 02:45 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+22/01/2025, 02:46 - Asha: Great work team 🔥
+22/01/2025, 02:46 - Ravi: Which chapter?
+22/01/2025, 02:51 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+22/01/2025, 02:52 - Ravi: Which chapter?
+22/01/2025, 02:54 - Asha: Morning all ☀️
+22/01/2025, 03:02 - Kabir: Haha 😂
+22/01/2025, 03:22 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+22/01/2025, 03:24 - Ravi: Haan, 10 baje
+22/01/2025, 17:03 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+22/01/2025, 17:05 - Asha: Great work team 🔥
+22/01/2025, 17:09 - Asha: Let's meet at the canteen at 5 😄
+22/01/2025, 17:09 - Ravi: On it
+22/01/2025, 17:13 - Asha: Great work team 🔥
+22/01/2025, 17:25 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+22/01/2025, 17:39 - Kabir: <Media omitted>
+22/01/2025, 17:41 - Asha: Great work team 🔥
+22/01/2025, 17:47 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+22/01/2025, 17:50 - Asha: Thank you so much 🙏
+23/01/2025, 08:37 - Asha: Let's meet at the canteen at 5 😄
+23/01/2025, 08:37 - Ravi: Kal class hai kya?
+23/01/2025, 08:42 - Asha: Who's free for a library session today? 📚
+23/01/2025, 08:46 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+23/01/2025, 08:49 - Asha: Sending the notes now 📎 <This message was edited>
+23/01/2025, 09:09 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+24/01/2025, 21:26 - Asha: Morning all ☀️
+24/01/2025, 21:36 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+24/01/2025, 21:42 - Asha: Reminder: viva on Monday 😬
+24/01/2025, 21:42 - Ravi: Yes
+24/01/2025, 21:44 - Ravi: Which chapter?
+24/01/2025, 21:45 - Ravi: Haan, 10 baje
+24/01/2025, 21:46 - Asha: Sending the notes now 📎
+24/01/2025, 21:48 - Asha: Who's free for a library session today? 📚
+24/01/2025, 21:50 - Ravi: Which chapter?
+24/01/2025, 22:10 - Kabir: <Media omitted>
+24/01/2025, 22:10 - Ravi: Haan, 10 baje
+24/01/2025, 22:24 - Kabir: Haha 😂
+24/01/2025, 02:24 - Kabir: This message was deleted
+24/01/2025, 02:25 - Asha: Morning all ☀️
+24/01/2025, 02:27 - Ravi: Kal class hai kya?
+24/01/2025, 02:39 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+24/01/2025, 02:59 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+24/01/2025, 03:05 - Asha: Done with the ML assignment 🎉🎉
+24/01/2025, 03:15 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+24/01/2025, 03:21 - Kabir: Still awake, finishing the report
+24/01/2025, 03:22 - Ravi: Haan, 10 baje
+24/01/2025, 03:24 - Asha: Who's free for a library session today? 📚
+24/01/2025, 03:26 - Ravi: Which chapter?
+24/01/2025, 03:45 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+25/01/2025, 23:13 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+25/01/2025, 23:19 - Asha: Sending the notes now 📎
+25/01/2025, 23:19 - Ravi: Count me in
+25/01/2025, 23:27 - Kabir: <Media omitted>
+25/01/2025, 23:32 - Asha: Reminder: viva on Monday 😬
+25/01/2025, 23:32 - Ravi: Sounds good 👍
+25/01/2025, 23:51 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+26/01/2025, 00:00 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+26/01/2025, 00:03 - Asha: Thank you so much 🙏
+26/01/2025, 20:29 - Asha: Who's free for a library session today? 📚
+26/01/2025, 20:30 - Ravi: On it
+26/01/2025, 20:36 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+26/01/2025, 21:05 - Kabir: Still awake, finishing the report
+26/01/2025, 21:09 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+26/01/2025, 21:32 - Kabir: <Media omitted>
+27/01/2025, 18:02 - Meera: The project demo went really well, the panel liked the confusion matrix part
+27/01/2025, 18:26 - Kabir: <Media omitted>
+27/01/2025, 18:31 - Asha: Sending the notes now 📎
+27/01/2025, 18:56 - Kabir: Still awake, finishing the report
+27/01/2025, 18:56 - Ravi: Haan, 10 baje
+27/01/2025, 19:23 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk
+27/01/2025, 19:23 - Ravi: Sounds good 👍
+27/01/2025, 19:37 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+28/01/2025, 02:09 - Kabir: This message was deleted
+28/01/2025, 02:09 - Ravi: Which chapter?
+28/01/2025, 02:20 - Meera: The project demo went really well, the panel liked the confusion matrix part
+28/01/2025, 02:24 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+28/01/2025, 02:25 - Ravi: On it
+28/01/2025, 02:26 - Ravi: Haan, 10 baje
+28/01/2025, 02:54 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk
+28/01/2025, 03:10 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+28/01/2025, 03:30 - Meera: The project demo went really well, the panel liked the confusion matrix part
+28/01/2025, 18:49 - Asha: Who's free for a library session today? 📚
+28/01/2025, 18:56 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+28/01/2025, 19:22 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+28/01/2025, 19:43 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk
+28/01/2025, 19:45 - Asha: Done with the ML assignment 🎉🎉
+28/01/2025, 19:47 - Ravi: Sharing my screen in 2 min
+28/01/2025, 19:50 - Asha: Thank you so much 🙏
+28/01/2025, 19:51 - Ravi: Which chapter?
+28/01/2025, 20:07 - Kabir: Haha 😂
+28/01/2025, 20:19 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+28/01/2025, 20:21 - Asha: Thank you so much 🙏
+28/01/2025, 20:35 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+28/01/2025, 20:37 - Asha: Thank you so much 🙏
+28/01/2025, 20:40 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk
+29/01/2025, 20:09 - Asha: Let's meet at the canteen at 5 😄
+29/01/2025, 20:25 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+29/01/2025, 20:26 - Asha: Thank you so much 🙏
+29/01/2025, 20:28 - Ravi: Haan, 10 baje
+29/01/2025, 20:36 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+29/01/2025, 20:46 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check? <This message was edited>
+29/01/2025, 20:53 - Meera: The project demo went really well, the panel liked the confusion matrix part
+29/01/2025, 20:55 - Ravi: On it
+29/01/2025, 21:01 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk
+29/01/2025, 21:16 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+29/01/2025, 21:21 - Kabir: Still awake, finishing the report
+29/01/2025, 21:21 - Ravi: Haan, 10 baje
+29/01/2025, 21:27 - Kabir: Still awake, finishing the report
+29/01/2025, 21:41 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+30/01/2025, 18:43 - Kabir: This message was deleted
+30/01/2025, 18:44 - Ravi: Sounds good 👍
+30/01/2025, 19:09 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+30/01/2025, 19:09 - Ravi: Which chapter?
+31/01/2025, 18:32 - Meera: The project demo went really well, the panel liked the confusion matrix part
+31/01/2025, 18:37 - Asha: Morning all ☀️
+31/01/2025, 18:37 - Ravi: Which chapter?
+31/01/2025, 18:59 - Kabir: Still awake, finishing the report
+31/01/2025, 19:09 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+31/01/2025, 19:09 - Ravi: Sharing my screen in 2 min
+31/01/2025, 19:10 - Ravi: On it
+31/01/2025, 19:25 - Kabir: Haha 😂
+31/01/2025, 19:30 - Kabir: Anyone up?
+01/02/2025, 01:08 - Kabir: Still awake, finishing the report
+01/02/2025, 01:08 - Ravi: Sounds good 👍
+01/02/2025, 01:17 - Kabir: <Media omitted>
+01/02/2025, 01:18 - Ravi: Kal class hai kya?
+01/02/2025, 01:18 - Ravi: Count me in
+01/02/2025, 01:21 - Asha: Let's meet at the canteen at 5 😄
+01/02/2025, 01:31 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+01/02/2025, 01:31 - Ravi: Kal class hai kya?
+01/02/2025, 01:32 - Asha: Let's meet at the canteen at 5 😄
+01/02/2025, 17:05 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+01/02/2025, 17:06 - Asha: Sending the notes now 📎
+01/02/2025, 17:09 - Asha: Done with the ML assignment 🎉🎉
+01/02/2025, 17:26 - Meera: The project demo went really well, the panel liked the confusion matrix part
+01/02/2025, 17:31 - Asha: Done with the ML assignment 🎉🎉
+01/02/2025, 17:36 - Kabir: This message was deleted
+01/02/2025, 17:38 - Asha: Sending the notes now 📎
+01/02/2025, 17:38 - Ravi: Count me in
+01/02/2025, 17:42 - Asha: Reminder: viva on Monday 😬
+01/02/2025, 17:42 - Ravi: Count me in
+03/02/2025, 02:30 - Kabir: Anyone up?
+03/02/2025, 02:58 - Kabir: Anyone up?
+03/02/2025, 03:02 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk <This message was edited>
+03/02/2025, 03:04 - Asha: Thank you so much 🙏
+03/02/2025, 03:19 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+03/02/2025, 13:21 - Asha: Done with the ML assignment 🎉🎉
+03/02/2025, 13:21 - Ravi: Sharing my screen in 2 min
+03/02/2025, 13:33 - Meera: The project demo went really well, the panel liked the confusion matrix part
+03/02/2025, 13:49 - Meera: The project demo went really well, the panel liked the confusion matrix part
+03/02/2025, 14:04 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+03/02/2025, 14:06 - Ravi: Count me in <This message was edited>
+03/02/2025, 14:07 - Asha: Reminder: viva on Monday 😬
+03/02/2025, 08:47 - Asha: Great work team 🔥
+03/02/2025, 08:47 - Ravi: Haan, 10 baje
+03/02/2025, 08:48 - Asha: Done with the ML assignment 🎉🎉
+03/02/2025, 08:52 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+03/02/2025, 08:58 - Asha: Great work team 🔥
+04/02/2025, 08:28 - Asha: Reminder: viva on Monday 😬
+04/02/2025, 08:30 - Ravi: Which chapter?
+04/02/2025, 08:56 - Kabir: Anyone up?
+04/02/2025, 09:03 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+04/02/2025, 09:08 - Meera: The project demo went really well, the panel liked the confusion matrix part
+04/02/2025, 09:10 - Asha: Great work team 🔥
+04/02/2025, 09:15 - Asha: Let's meet at the canteen at 5 😄
+04/02/2025, 09:17 - Asha: Done with the ML assignment 🎉🎉
+04/02/2025, 09:21 - Asha: Done with the ML assignment 🎉🎉
+04/02/2025, 09:39 - Meera: The project demo went really well, the panel liked the confusion matrix part
+04/02/2025, 09:39 - Ravi: Sharing my screen in 2 min
+04/02/2025, 09:40 - Ravi: Which chapter?
+04/02/2025, 20:47 - Asha: Let's meet at the canteen at 5 😄
+04/02/2025, 20:48 - Asha: Who's free for a library session today? 📚
+04/02/2025, 20:48 - Ravi: On it
+04/02/2025, 20:52 - Asha: Great work team 🔥
+04/02/2025, 20:58 - Asha: Sending the notes now 📎
+04/02/2025, 20:59 - Asha: Morning all ☀️
+04/02/2025, 08:48 - Ravi: Sounds good 👍
+04/02/2025, 08:51 - Asha: Let's meet at the canteen at 5 😄 <This message was edited>
+04/02/2025, 08:52 - Ravi: Sharing my screen in 2 min
+04/02/2025, 08:55 - Asha: Great work team 🔥
+04/02/2025, 09:15 - Kabir: This message was deleted
+04/02/2025, 09:16 - Ravi: Sounds good 👍
+04/02/2025, 09:16 - Ravi: Haan, 10 baje
+04/02/2025, 09:33 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+04/02/2025, 09:40 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+04/02/2025, 09:42 - Ravi: Which chapter?
+04/02/2025, 09:54 - Kabir: Still awake, finishing the report
+05/02/2025, 09:22 - Asha: Who's free for a library session today? 📚
+05/02/2025, 09:22 - Ravi: Sharing my screen in 2 min
+05/02/2025, 09:30 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+05/02/2025, 09:33 - Asha: Let's meet at the canteen at 5 😄
+05/02/2025, 09:34 - Ravi: On it
+05/02/2025, 09:37 - Asha: Thank you so much 🙏
+05/02/2025, 10:03 - Kabir: <Media omitted>
+05/02/2025, 10:14 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+05/02/2025, 10:15 - Ravi: Haan, 10 baje
+05/02/2025, 10:18 - Asha: Thank you so much 🙏
+05/02/2025, 09:45 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+05/02/2025, 09:45 - Ravi: Count me in
+05/02/2025, 09:51 - Asha: Morning all ☀️ <This message was edited>
+06/02/2025, 08:02 - Asha: Morning all ☀️
+06/02/2025, 08:03 - Ravi: Count me in
+06/02/2025, 08:12 - Kabir: This message was deleted
+06/02/2025, 08:17 - Asha: Let's meet at the canteen at 5 😄
+06/02/2025, 08:19 - Ravi: Sharing my screen in 2 min
+06/02/2025, 08:21 - Ravi: Sounds good 👍
+07/02/2025, 09:06 - Asha: Reminder: viva on Monday 😬
+07/02/2025, 09:19 - Kabir: This message was deleted
+07/02/2025, 09:37 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+07/02/2025, 09:43 - Kabir: Still awake, finishing the report
+07/02/2025, 09:48 - Asha: Thank you so much 🙏
+07/02/2025, 09:55 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+07/02/2025, 09:56 - Ravi: Kal class hai kya?
+07/02/2025, 10:00 - Asha: Done with the ML assignment 🎉🎉
+07/02/2025, 10:05 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+07/02/2025, 10:10 - Asha: Let's meet at the canteen at 5 😄 <This message was edited>
+07/02/2025, 10:12 - Ravi: Yes
+07/02/2025, 08:55 - Asha: Thank you so much 🙏
+07/02/2025, 09:03 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+07/02/2025, 09:04 - Ravi: Which chapter?
+07/02/2025, 09:05 - Asha: Who's free for a library session today? 📚
+07/02/2025, 09:08 - Asha: Sending the notes now 📎
+07/02/2025, 09:24 - Kabir: <Media omitted> <This message was edited>
+07/02/2025, 09:26 - Ravi: On it
+07/02/2025, 09:42 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+07/02/2025, 09:48 - Asha: Morning all ☀️
+07/02/2025, 09:50 - Ravi: Count me in
+07/02/2025, 09:51 - Asha: Sending the notes now 📎 <This message was edited>
+07/02/2025, 17:07 - Asha: Great work team 🔥
+07/02/2025, 17:12 - Asha: Great work team 🔥
+07/02/2025, 17:18 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+07/02/2025, 17:20 - Ravi: Kal class hai kya?
+07/02/2025, 17:21 - Asha: Who's free for a library session today? 📚
+07/02/2025, 17:35 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+07/02/2025, 17:36 - Ravi: Sharing my screen in 2 min
+07/02/2025, 17:59 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk
+07/02/2025, 18:01 - Ravi: Kal class hai kya?
+07/02/2025, 18:07 - Meera: The project demo went really well, the panel liked the confusion matrix part
+07/02/2025, 18:07 - Ravi: Which chapter?
+07/02/2025, 18:28 - Kabir: Anyone up?
+07/02/2025, 18:33 - Asha: Who's free for a library session today? 📚
+08/02/2025, 08:11 - Asha: Reminder: viva on Monday 😬
+08/02/2025, 08:11 - Ravi: Haan, 10 baje
+08/02/2025, 08:16 - Asha: Let's meet at the canteen at 5 😄
+08/02/2025, 08:19 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk <This message was edited>
+08/02/2025, 08:21 - Ravi: Which chapter?
+08/02/2025, 08:36 - Meera: The project demo went really well, the panel liked the confusion matrix part
+08/02/2025, 08:43 - Kabir: This message was deleted
+08/02/2025, 08:44 - Asha: Who's free for a library session today? 📚
+08/02/2025, 08:55 - Kabir: Anyone up?
+08/02/2025, 08:59 - Asha: Reminder: viva on Monday 😬
+08/02/2025, 09:11 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+08/02/2025, 09:15 - Asha: Morning all ☀️
+08/02/2025, 20:39 - Meera: The project demo went really well, the panel liked the confusion matrix part
+08/02/2025, 20:41 - Ravi: Yes
+08/02/2025, 20:45 - Asha: Who's free for a library session today? 📚
+08/02/2025, 20:52 - Kabir: This message was deleted
+08/02/2025, 20:52 - Ravi: Haan, 10 baje
+08/02/2025, 20:53 - Ravi: Count me in
+08/02/2025, 20:54 - Asha: Reminder: viva on Monday 😬
+08/02/2025, 20:55 - Ravi: Sharing my screen in 2 min
+08/02/2025, 21:00 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+08/02/2025, 21:02 - Ravi: Which chapter?
+09/02/2025, 21:40 - Asha: Sending the notes now 📎
+09/02/2025, 21:51 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+09/02/2025, 22:03 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+10/02/2025, 02:29 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+10/02/2025, 02:40 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+10/02/2025, 02:45 - Asha: Who's free for a library session today? 📚
+10/02/2025, 03:00 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+10/02/2025, 03:00 - Ravi: Yes
+10/02/2025, 03:19 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+10/02/2025, 03:47 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+10/02/2025, 03:48 - Ravi: Which chapter?
+10/02/2025, 03:56 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+10/02/2025, 04:18 - Kabir: This message was deleted
+10/02/2025, 04:20 - Ravi: Count me in
+10/02/2025, 04:40 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+10/02/2025, 04:46 - Asha: Sending the notes now 📎
+10/02/2025, 05:05 - Meera: The project demo went really well, the panel liked the confusion matrix part
+11/02/2025, 20:06 - Asha: Morning all ☀️
+11/02/2025, 20:08 - Ravi: On it
+11/02/2025, 20:28 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+11/02/2025, 20:30 - Ravi: On it
+11/02/2025, 20:34 - Asha: Thank you so much 🙏
+11/02/2025, 20:36 - Ravi: Kal class hai kya?
+11/02/2025, 20:48 - Kabir: Anyone up?
+11/02/2025, 21:03 - Kabir: Anyone up?
+11/02/2025, 21:21 - Kabir: Haha 😂
+11/02/2025, 21:23 - Asha: Sending the notes now 📎
+11/02/2025, 21:37 - Kabir: Still awake, finishing the report
+11/02/2025, 21:38 - Ravi: Which chapter?
+11/02/2025, 21:46 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+11/02/2025, 21:52 - Asha: Morning all ☀️
+12/02/2025, 20:08 - Kabir: <Media omitted>
+12/02/2025, 20:19 - Meera: The project demo went really well, the panel liked the confusion matrix part
+12/02/2025, 20:21 - Ravi: Kal class hai kya?
+12/02/2025, 20:41 - Kabir: Anyone up?
+13/02/2025, 17:41 - Asha: Let's meet at the canteen at 5 😄
+13/02/2025, 17:47 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+13/02/2025, 17:48 - Ravi: Sharing my screen in 2 min
+13/02/2025, 17:58 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+13/02/2025, 18:01 - Asha: Morning all ☀️
+13/02/2025, 18:31 - Kabir: Still awake, finishing the report
+13/02/2025, 18:31 - Ravi: Kal class hai kya?
+13/02/2025, 18:20 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+13/02/2025, 18:25 - Asha: Reminder: viva on Monday 😬
+13/02/2025, 18:37 - Kabir: This message was deleted
+13/02/2025, 19:01 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+13/02/2025, 19:05 - Asha: Thank you so much 🙏
+14/02/2025, 01:09 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+14/02/2025, 01:20 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+14/02/2025, 01:25 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+14/02/2025, 01:32 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+14/02/2025, 01:33 - Asha: Sending the notes now 📎
+14/02/2025, 01:37 - Kabir: This message was deleted
+14/02/2025, 01:38 - Asha: Let's meet at the canteen at 5 😄
+14/02/2025, 02:03 - Kabir: Still awake, finishing the report
+14/02/2025, 02:09 - Asha: Done with the ML assignment 🎉🎉
+14/02/2025, 02:09 - Ravi: Haan, 10 baje
+14/02/2025, 20:18 - Ravi: Sharing my screen in 2 min
+14/02/2025, 20:46 - Kabir: Haha 😂
+14/02/2025, 20:47 - Asha: Sending the notes now 📎
+14/02/2025, 20:52 - Asha: Sending the notes now 📎
+14/02/2025, 20:53 - Ravi: Count me in
+14/02/2025, 20:54 - Asha: Thank you so much 🙏
+14/02/2025, 21:10 - Kabir: Still awake, finishing the report
+14/02/2025, 21:10 - Ravi: Which chapter?
+14/02/2025, 18:03 - Ravi: Which chapter?
+14/02/2025, 18:23 - Kabir: This message was deleted
+14/02/2025, 18:28 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+14/02/2025, 18:31 - Asha: Let's meet at the canteen at 5 😄
+15/02/2025, 21:58 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+15/02/2025, 22:03 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+15/02/2025, 22:11 - Kabir: Still awake, finishing the report
+15/02/2025, 22:23 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+15/02/2025, 22:36 - Meera: The project demo went really well, the panel liked the confusion matrix part
+15/02/2025, 08:55 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+15/02/2025, 08:56 - Ravi: Which chapter?
+15/02/2025, 09:01 - Asha: Let's meet at the canteen at 5 😄
+15/02/2025, 09:47 - Ravi: Kal class hai kya?
+15/02/2025, 09:47 - Ravi: Which chapter?
+15/02/2025, 09:48 - Asha: Thank you so much 🙏
+15/02/2025, 10:07 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk
+15/02/2025, 10:19 - Meera: The project demo went really well, the panel liked the confusion matrix part
+15/02/2025, 10:25 - Asha: Morning all ☀️
+17/02/2025, 08:55 - Kabir: <Media omitted>
+17/02/2025, 08:55 - Ravi: On it
+17/02/2025, 08:58 - Asha: Sending the notes now 📎
+17/02/2025, 08:58 - Ravi: Sharing my screen in 2 min
+17/02/2025, 09:12 - Kabir: <Media omitted>
+17/02/2025, 09:30 - Kabir: Haha 😂 <This message was edited>
+17/02/2025, 09:31 - Ravi: Which chapter?
+17/02/2025, 09:31 - Ravi: Yes
+17/02/2025, 09:36 - Asha: Morning all ☀️
+17/02/2025, 09:36 - Ravi: Yes
+17/02/2025, 09:48 - Kabir: <Media omitted>
+17/02/2025, 10:17 - Kabir: This message was deleted <This message was edited>
+17/02/2025, 10:19 - Ravi: Kal class hai kya?
+17/02/2025, 10:25 - Asha: Let's meet at the canteen at 5 😄
+17/02/2025, 02:15 - Kabir: Still awake, finishing the report
+17/02/2025, 02:19 - Asha: Done with the ML assignment 🎉🎉
+17/02/2025, 02:28 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam <This message was edited>
+17/02/2025, 02:46 - Kabir: Anyone up?
+17/02/2025, 02:47 - Asha: Done with the ML assignment 🎉🎉
+17/02/2025, 02:59 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+17/02/2025, 03:23 - Kabir: Haha 😂
+17/02/2025, 03:23 - Ravi: Haan, 10 baje
+17/02/2025, 02:35 - Kabir: <Media omitted>
+17/02/2025, 02:46 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+17/02/2025, 02:47 - Asha: Let's meet at the canteen at 5 😄
+17/02/2025, 03:02 - Meera: The project demo went really well, the panel liked the confusion matrix part
+17/02/2025, 03:05 - Kabir: <Media omitted>
+17/02/2025, 03:19 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+17/02/2025, 03:45 - Kabir: This message was deleted
+18/02/2025, 18:50 - Asha: Thank you so much 🙏
+18/02/2025, 18:52 - Asha: Great work team 🔥
+18/02/2025, 19:04 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+18/02/2025, 19:08 - Asha: Who's free for a library session today? 📚
+18/02/2025, 19:09 - Ravi: Yes
+18/02/2025, 19:13 - Kabir: Haha 😂
+18/02/2025, 19:30 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+18/02/2025, 19:36 - Asha: Morning all ☀️
+18/02/2025, 19:55 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+18/02/2025, 20:13 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+18/02/2025, 20:23 - Kabir: Haha 😂
+18/02/2025, 20:32 - Meera: The project demo went really well, the panel liked the confusion matrix part
+18/02/2025, 20:33 - Asha: Let's meet at the canteen at 5 😄
+19/02/2025, 17:10 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+19/02/2025, 17:13 - Asha: Who's free for a library session today? 📚
+19/02/2025, 17:14 - Asha: Done with the ML assignment 🎉🎉
+19/02/2025, 17:16 - Ravi: Haan, 10 baje
+19/02/2025, 17:16 - Ravi: Which chapter?
+19/02/2025, 17:33 - Meera: The project demo went really well, the panel liked the confusion matrix part
+19/02/2025, 17:37 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam <This message was edited>
+19/02/2025, 17:37 - Ravi: On it
+19/02/2025, 17:40 - Asha: Reminder: viva on Monday 😬
+19/02/2025, 17:40 - Ravi: Sharing my screen in 2 min
+19/02/2025, 17:42 - Ravi: Which chapter?
+19/02/2025, 17:56 - Meera: The project demo went really well, the panel liked the confusion matrix part
+20/02/2025, 23:34 - Kabir: <Media omitted>
+20/02/2025, 23:35 - Ravi: Haan, 10 baje
+20/02/2025, 23:53 - Kabir: Haha 😂
+20/02/2025, 23:54 - Ravi: Haan, 10 baje <This message was edited>
+20/02/2025, 23:58 - Meera: The project demo went really well, the panel liked the confusion matrix part
+21/02/2025, 00:00 - Ravi: Haan, 10 baje
+21/02/2025, 00:25 - Kabir: This message was deleted
+21/02/2025, 08:27 - Asha: Let's meet at the canteen at 5 😄
+21/02/2025, 08:49 - Kabir: This message was deleted
+21/02/2025, 08:53 - Kabir: This message was deleted
+21/02/2025, 08:57 - Asha: Morning all ☀️
+21/02/2025, 09:24 - Kabir: Anyone up?
+21/02/2025, 09:33 - Meera: The project demo went really well, the panel liked the confusion matrix part
+21/02/2025, 01:13 - Kabir: This message was deleted
+21/02/2025, 01:20 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+21/02/2025, 01:25 - Asha: Who's free for a library session today? 📚
+21/02/2025, 01:27 - Ravi: Sounds good 👍
+21/02/2025, 20:40 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+21/02/2025, 20:45 - Asha: Let's meet at the canteen at 5 😄
+21/02/2025, 20:46 - Ravi: Count me in
+21/02/2025, 20:48 - Asha: Let's meet at the canteen at 5 😄
+21/02/2025, 20:52 - Kabir: Anyone up?
+21/02/2025, 20:52 - Ravi: Sharing my screen in 2 min
+21/02/2025, 20:58 - Asha: Sending the notes now 📎
+21/02/2025, 21:01 - Asha: Done with the ML assignment 🎉🎉
+21/02/2025, 21:03 - Ravi: Sharing my screen in 2 min
+21/02/2025, 21:04 - Asha: Morning all ☀️
+21/02/2025, 21:33 - Kabir: Still awake, finishing the report
+21/02/2025, 21:35 - Ravi: Count me in
+21/02/2025, 22:01 - Kabir: Haha 😂
+21/02/2025, 22:06 - Asha: Morning all ☀️
+22/02/2025, 20:51 - Ravi: Sounds good 👍
+22/02/2025, 20:51 - Ravi: Kal class hai kya?
+22/02/2025, 20:53 - Ravi: Sharing my screen in 2 min
+22/02/2025, 20:56 - Asha: Morning all ☀️
+22/02/2025, 21:13 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+22/02/2025, 21:17 - Asha: Reminder: viva on Monday 😬
+22/02/2025, 21:41 - Kabir: Still awake, finishing the report
+22/02/2025, 21:43 - Ravi: Count me in
+22/02/2025, 21:47 - Asha: Thank you so much 🙏
+22/02/2025, 22:06 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+22/02/2025, 22:10 - Asha: Done with the ML assignment 🎉🎉
+22/02/2025, 22:19 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check? <This message was edited>
+22/02/2025, 21:11 - Asha: Thank you so much 🙏
+22/02/2025, 21:41 - Kabir: Anyone up?
+22/02/2025, 21:43 - Ravi: On it
+22/02/2025, 22:03 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+22/02/2025, 22:11 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+22/02/2025, 22:34 - Kabir: Anyone up?
+22/02/2025, 02:14 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+22/02/2025, 02:33 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+22/02/2025, 03:00 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+22/02/2025, 03:03 - Asha: Reminder: viva on Monday 😬
+22/02/2025, 03:19 - Kabir: <Media omitted>
+22/02/2025, 03:32 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+22/02/2025, 03:36 - Asha: Great work team 🔥
+22/02/2025, 03:38 - Ravi: Yes
+22/02/2025, 03:42 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+22/02/2025, 03:43 - Ravi: Haan, 10 baje
+22/02/2025, 03:49 - Asha: Sending the notes now 📎
+22/02/2025, 03:59 - Kabir: <Media omitted>
+22/02/2025, 04:11 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+24/02/2025, 17:42 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+24/02/2025, 17:42 - Ravi: Count me in
+24/02/2025, 17:43 - Asha: Reminder: viva on Monday 😬
+24/02/2025, 17:48 - Asha: Let's meet at the canteen at 5 😄
+24/02/2025, 17:57 - Meera: The project demo went really well, the panel liked the confusion matrix part
+24/02/2025, 18:03 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+24/02/2025, 18:16 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+25/02/2025, 13:55 - Asha: Great work team 🔥
+25/02/2025, 14:10 - Kabir: This message was deleted
+25/02/2025, 14:20 - Meera: The project demo went really well, the panel liked the confusion matrix part
+26/02/2025, 08:35 - Asha: Sending the notes now 📎
+26/02/2025, 08:40 - Kabir: Anyone up? <This message was edited>
+26/02/2025, 08:40 - Ravi: Haan, 10 baje
+26/02/2025, 08:57 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+26/02/2025, 09:09 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+27/02/2025, 20:53 - Ravi: Count me in
+27/02/2025, 20:53 - Ravi: Sounds good 👍
+27/02/2025, 20:55 - Ravi: Count me in
+27/02/2025, 21:13 - Kabir: <Media omitted>
+27/02/2025, 21:16 - Kabir: This message was deleted
+27/02/2025, 21:46 - Kabir: Anyone up?
+27/02/2025, 21:50 - Asha: Morning all ☀️
+28/02/2025, 21:37 - Asha: Done with the ML assignment 🎉🎉
+28/02/2025, 21:55 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk
+28/02/2025, 22:05 - Kabir: Anyone up?
+28/02/2025, 22:05 - Ravi: Kal class hai kya?
+28/02/2025, 22:11 - Asha: Sending the notes now 📎
+01/03/2025, 18:52 - Ravi: Count me in
+01/03/2025, 18:54 - Asha: Let's meet at the canteen at 5 😄
+01/03/2025, 19:07 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk
+01/03/2025, 19:16 - Kabir: <Media omitted>
+01/03/2025, 19:45 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk
+01/03/2025, 19:48 - Asha: Sending the notes now 📎
+01/03/2025, 19:52 - Kabir: Anyone up?
+01/03/2025, 19:54 - Ravi: Count me in
+01/03/2025, 19:55 - Asha: Morning all ☀️
+01/03/2025, 20:24 - Kabir: <Media omitted>
+01/03/2025, 20:36 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+01/03/2025, 20:54 - Meera: The project demo went really well, the panel liked the confusion matrix part
+03/03/2025, 21:13 - Ravi: On it
+03/03/2025, 21:15 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+03/03/2025, 21:28 - Kabir: Still awake, finishing the report
+03/03/2025, 21:32 - Asha: Thank you so much 🙏
+03/03/2025, 21:41 - Meera: The project demo went really well, the panel liked the confusion matrix part
+03/03/2025, 21:41 - Ravi: Sharing my screen in 2 min
+03/03/2025, 21:42 - Asha: Who's free for a library session today? 📚
+03/03/2025, 22:05 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+03/03/2025, 22:07 - Ravi: Haan, 10 baje
+03/03/2025, 22:25 - Meera: The project demo went really well, the panel liked the confusion matrix part
+03/03/2025, 22:38 - Meera: The project demo went really well, the panel liked the confusion matrix part
+03/03/2025, 22:40 - Ravi: Sharing my screen in 2 min
+03/03/2025, 13:23 - Asha: Thank you so much 🙏
+03/03/2025, 13:24 - Ravi: Yes
+03/03/2025, 13:26 - Ravi: Count me in
+03/03/2025, 13:42 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam <This message was edited>
+03/03/2025, 13:42 - Ravi: Which chapter?
+03/03/2025, 13:46 - Meera: The project demo went really well, the panel liked the confusion matrix part
+03/03/2025, 13:47 - Asha: Sending the notes now 📎
+03/03/2025, 13:52 - Meera: The project demo went really well, the panel liked the confusion matrix part
+03/03/2025, 13:55 - Asha: Thank you so much 🙏
+03/03/2025, 14:00 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+03/03/2025, 21:49 - Asha: Morning all ☀️
+03/03/2025, 21:58 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+03/03/2025, 21:59 - Ravi: Which chapter?
+03/03/2025, 22:06 - Kabir: Still awake, finishing the report
+03/03/2025, 22:10 - Asha: Great work team 🔥
+03/03/2025, 22:20 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+03/03/2025, 22:33 - Meera: The project demo went really well, the panel liked the confusion matrix part
+03/03/2025, 22:41 - Kabir: Anyone up?
+04/03/2025, 18:24 - Asha: Reminder: viva on Monday 😬
+04/03/2025, 18:48 - Kabir: This message was deleted
+04/03/2025, 19:17 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+04/03/2025, 19:21 - Asha: Great work team 🔥
+04/03/2025, 19:22 - Ravi: Haan, 10 baje
+04/03/2025, 19:24 - Ravi: Sharing my screen in 2 min
+04/03/2025, 19:32 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+04/03/2025, 19:33 - Ravi: Kal class hai kya?
+04/03/2025, 19:36 - Asha: Morning all ☀️
+04/03/2025, 09:31 - Ravi: Sounds good 👍
+04/03/2025, 09:39 - Meera: The project demo went really well, the panel liked the confusion matrix part
+04/03/2025, 09:46 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+04/03/2025, 09:59 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+04/03/2025, 20:38 - Ravi: Sounds good 👍
+04/03/2025, 20:44 - Asha: Thank you so much 🙏
+04/03/2025, 20:47 - Asha: Thank you so much 🙏
+04/03/2025, 20:48 - Asha: Morning all ☀️
+04/03/2025, 20:50 - Asha: Morning all ☀️
+04/03/2025, 20:50 - Ravi: Sharing my screen in 2 min
+04/03/2025, 20:53 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+04/03/2025, 20:59 - Asha: Morning all ☀️
+04/03/2025, 21:05 - Meera: The project demo went really well, the panel liked the confusion matrix part
+04/03/2025, 21:06 - Ravi: Sharing my screen in 2 min
+05/03/2025, 08:43 - Asha: Thank you so much 🙏
+05/03/2025, 08:47 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+05/03/2025, 09:02 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+05/03/2025, 09:08 - Asha: Who's free for a library session today? 📚
+05/03/2025, 09:24 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+05/03/2025, 09:32 - Kabir: Anyone up?
+05/03/2025, 09:32 - Ravi: Count me in
+05/03/2025, 09:54 - Kabir: This message was deleted
+05/03/2025, 10:01 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+05/03/2025, 10:22 - Kabir: Still awake, finishing the report
+05/03/2025, 10:36 - Meera: The project demo went really well, the panel liked the confusion matrix part
+06/03/2025, 20:11 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+06/03/2025, 20:11 - Ravi: Haan, 10 baje
+06/03/2025, 20:12 - Asha: Done with the ML assignment 🎉🎉
+06/03/2025, 20:21 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+06/03/2025, 20:37 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+06/03/2025, 20:46 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+06/03/2025, 21:15 - Kabir: Anyone up?
+06/03/2025, 21:23 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+06/03/2025, 21:24 - Ravi: Sounds good 👍
+07/03/2025, 19:05 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+07/03/2025, 19:07 - Ravi: Sharing my screen in 2 min
+07/03/2025, 19:09 - Asha: Reminder: viva on Monday 😬
+07/03/2025, 19:13 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+07/03/2025, 19:19 - Asha: Great work team 🔥
+07/03/2025, 19:21 - Asha: Thank you so much 🙏
+07/03/2025, 19:23 - Ravi: Haan, 10 baje
+07/03/2025, 19:24 - Ravi: On it
+07/03/2025, 19:26 - Ravi: Haan, 10 baje
+08/03/2025, 21:15 - Meera: The project demo went really well, the panel liked the confusion matrix part
+08/03/2025, 21:16 - Ravi: Count me in
+08/03/2025, 21:33 - Kabir: Still awake, finishing the report
+08/03/2025, 21:46 - Meera: The project demo went really well, the panel liked the confusion matrix part
+08/03/2025, 21:52 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+08/03/2025, 21:53 - Ravi: Sharing my screen in 2 min
+08/03/2025, 22:22 - Kabir: Haha 😂
+08/03/2025, 22:26 - Asha: Great work team 🔥
+08/03/2025, 22:30 - Asha: Thank you so much 🙏
+08/03/2025, 22:47 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+08/03/2025, 22:47 - Ravi: Haan, 10 baje
+08/03/2025, 23:03 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+08/03/2025, 23:07 - Asha: Sending the notes now 📎
+10/03/2025, 08:19 - Asha: Done with the ML assignment 🎉🎉
+10/03/2025, 08:49 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk
+10/03/2025, 09:05 - Meera: The project demo went really well, the panel liked the confusion matrix part
+10/03/2025, 09:05 - Ravi: Yes
+10/03/2025, 09:06 - Ravi: Which chapter?
+10/03/2025, 08:23 - Asha: Let's meet at the canteen at 5 😄
+10/03/2025, 08:27 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+10/03/2025, 08:29 - Ravi: Count me in
+10/03/2025, 08:29 - Ravi: Yes
+10/03/2025, 08:44 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+10/03/2025, 08:46 - Ravi: Haan, 10 baje
+10/03/2025, 08:54 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+10/03/2025, 08:55 - Asha: Reminder: viva on Monday 😬
+10/03/2025, 08:56 - Asha: Great work team 🔥
+10/03/2025, 09:01 - Asha: Sending the notes now 📎
+10/03/2025, 09:16 - Kabir: Haha 😂
+10/03/2025, 09:18 - Ravi: Which chapter?
+10/03/2025, 09:27 - Ravi: Which chapter?
+10/03/2025, 09:31 - Asha: Great work team 🔥
+10/03/2025, 09:52 - Kabir: Anyone up?
+10/03/2025, 09:54 - Ravi: Haan, 10 baje
+10/03/2025, 10:06 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+10/03/2025, 10:07 - Ravi: Count me in
+10/03/2025, 10:11 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+10/03/2025, 10:15 - Asha: Let's meet at the canteen at 5 😄
+10/03/2025, 10:24 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+10/03/2025, 10:54 - Kabir: This message was deleted
+10/03/2025, 11:00 - Asha: Morning all ☀️
+10/03/2025, 11:01 - Ravi: Count me in
+10/03/2025, 11:09 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+11/03/2025, 17:52 - Asha: Sending the notes now 📎
+11/03/2025, 17:55 - Asha: Morning all ☀️
+11/03/2025, 17:57 - Ravi: Kal class hai kya?
+11/03/2025, 18:22 - Kabir: Still awake, finishing the report
+11/03/2025, 18:41 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+11/03/2025, 18:44 - Asha: Morning all ☀️
+11/03/2025, 18:54 - Meera: The project demo went really well, the panel liked the confusion matrix part
+12/03/2025, 09:33 - Ravi: Which chapter?
+12/03/2025, 09:34 - Ravi: On it
+12/03/2025, 09:39 - Asha: Reminder: viva on Monday 😬
+12/03/2025, 09:51 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+12/03/2025, 09:52 - Ravi: Sounds good 👍
+12/03/2025, 09:57 - Asha: Done with the ML assignment 🎉🎉
+13/03/2025, 21:43 - Asha: Reminder: viva on Monday 😬
+13/03/2025, 21:47 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+13/03/2025, 21:48 - Asha: Morning all ☀️
+13/03/2025, 22:02 - Kabir: <Media omitted>
+13/03/2025, 22:13 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+13/03/2025, 22:15 - Ravi: Yes
+13/03/2025, 22:36 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+13/03/2025, 22:56 - Kabir: Anyone up?
+14/03/2025, 08:16 - Asha: Thank you so much 🙏
+14/03/2025, 08:22 - Asha: Thank you so much 🙏
+14/03/2025, 08:33 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk
+14/03/2025, 08:37 - Asha: Thank you so much 🙏
+14/03/2025, 08:37 - Ravi: Kal class hai kya?
+15/03/2025, 08:42 - Ravi: Count me in
+15/03/2025, 08:43 - Asha: Sending the notes now 📎
+15/03/2025, 09:04 - Kabir: Still awake, finishing the report
+15/03/2025, 09:05 - Ravi: Kal class hai kya?
+15/03/2025, 09:08 - Asha: Done with the ML assignment 🎉🎉
+15/03/2025, 09:09 - Asha: Reminder: viva on Monday 😬
+15/03/2025, 09:11 - Ravi: Which chapter?
+15/03/2025, 09:25 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk
+15/03/2025, 09:26 - Ravi: Sounds good 👍
+15/03/2025, 09:37 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+15/03/2025, 09:51 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+15/03/2025, 10:19 - Kabir: Still awake, finishing the report
+15/03/2025, 10:24 - Asha: Great work team 🔥
+15/03/2025, 17:55 - Asha: Great work team 🔥
+15/03/2025, 18:02 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+15/03/2025, 18:03 - Ravi: Kal class hai kya?
+17/03/2025, 13:27 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+17/03/2025, 13:28 - Ravi: Which chapter?
+17/03/2025, 13:30 - Ravi: Sharing my screen in 2 min
+17/03/2025, 13:35 - Asha: Sending the notes now 📎
+17/03/2025, 13:48 - Meera: The project demo went really well, the panel liked the confusion matrix part
+17/03/2025, 13:48 - Ravi: Count me in
+17/03/2025, 13:51 - Asha: Done with the ML assignment 🎉🎉
+17/03/2025, 13:51 - Ravi: Yes
+17/03/2025, 13:52 - Ravi: Haan, 10 baje
+17/03/2025, 13:57 - Asha: Morning all ☀️
+17/03/2025, 13:57 - Ravi: Sharing my screen in 2 min
+18/03/2025, 08:32 - Asha: Who's free for a library session today? 📚
+18/03/2025, 08:32 - Ravi: Yes
+18/03/2025, 08:32 - Ravi: Haan, 10 baje
+18/03/2025, 08:36 - Asha: Let's meet at the canteen at 5 😄
+18/03/2025, 08:37 - Ravi: On it
+19/03/2025, 13:35 - Asha: Morning all ☀️
+19/03/2025, 13:51 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+19/03/2025, 13:53 - Ravi: Sharing my screen in 2 min
+19/03/2025, 14:13 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+19/03/2025, 14:17 - Meera: The project demo went really well, the panel liked the confusion matrix part
+19/03/2025, 14:31 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+19/03/2025, 14:50 - Kabir: Still awake, finishing the report
+19/03/2025, 14:57 - Kabir: Still awake, finishing the report
+19/03/2025, 14:59 - Asha: Done with the ML assignment 🎉🎉
+19/03/2025, 15:17 - Meera: The project demo went really well, the panel liked the confusion matrix part
+20/03/2025, 17:24 - Asha: Great work team 🔥
+20/03/2025, 17:48 - Kabir: Haha 😂
+20/03/2025, 17:52 - Asha: Done with the ML assignment 🎉🎉
+20/03/2025, 17:54 - Ravi: Yes
+20/03/2025, 17:59 - Kabir: Still awake, finishing the report
+20/03/2025, 18:10 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+21/03/2025, 09:11 - Asha: Great work team 🔥
+21/03/2025, 09:12 - Ravi: Sounds good 👍 <This message was edited>
+21/03/2025, 09:16 - Asha: Done with the ML assignment 🎉🎉
+21/03/2025, 09:17 - Ravi: Haan, 10 baje
+21/03/2025, 09:19 - Asha: Sending the notes now 📎
+21/03/2025, 09:20 - Asha: Great work team 🔥
+21/03/2025, 09:22 - Ravi: Kal class hai kya?
+21/03/2025, 09:25 - Asha: Great work team 🔥
+21/03/2025, 09:27 - Ravi: Sounds good 👍
+21/03/2025, 09:51 - Kabir: Haha 😂
+21/03/2025, 09:58 - Kabir: <Media omitted>
+21/03/2025, 10:01 - Asha: Let's meet at the canteen at 5 😄
+22/03/2025, 17:42 - Asha: Great work team 🔥
+22/03/2025, 17:50 - Kabir: Haha 😂
+22/03/2025, 17:57 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+22/03/2025, 17:57 - Ravi: Count me in
+22/03/2025, 18:02 - Asha: Great work team 🔥
+22/03/2025, 18:06 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+22/03/2025, 18:25 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+22/03/2025, 18:47 - Kabir: Haha 😂
+22/03/2025, 18:50 - Asha: Who's free for a library session today? 📚
+22/03/2025, 18:50 - Ravi: Sounds good 👍
+22/03/2025, 18:56 - Asha: Thank you so much 🙏
+22/03/2025, 18:56 - Ravi: Sounds good 👍
+22/03/2025, 19:01 - Asha: Let's meet at the canteen at 5 😄 <This message was edited>
+22/03/2025, 19:08 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+24/03/2025, 17:29 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+24/03/2025, 17:31 - Asha: Done with the ML assignment 🎉🎉
+24/03/2025, 17:34 - Asha: Done with the ML assignment 🎉🎉
+24/03/2025, 17:36 - Asha: Done with the ML assignment 🎉🎉
+24/03/2025, 17:36 - Ravi: On it
+24/03/2025, 17:36 - Ravi: Sharing my screen in 2 min
+24/03/2025, 17:38 - Asha: Who's free for a library session today? 📚
+24/03/2025, 17:51 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+24/03/2025, 18:12 - Kabir: This message was deleted
+24/03/2025, 18:12 - Ravi: Yes
+24/03/2025, 18:17 - Kabir: <Media omitted>
+24/03/2025, 18:42 - Ravi: Count me in
+24/03/2025, 18:55 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk
+24/03/2025, 18:58 - Asha: Done with the ML assignment 🎉🎉
+24/03/2025, 19:13 - Kabir: Check this https://scikit-learn.org/stable/user_guide.html
+24/03/2025, 19:19 - Asha: Let's meet at the canteen at 5 😄
+24/03/2025, 19:36 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+24/03/2025, 19:37 - Asha: Done with the ML assignment 🎉🎉
+25/03/2025, 09:45 - Asha: Done with the ML assignment 🎉🎉
+25/03/2025, 09:45 - Ravi: Which chapter?
+25/03/2025, 09:58 - Kabir: Anyone up?
+25/03/2025, 10:16 - Kabir: Still awake, finishing the report
+25/03/2025, 10:17 - Asha: Sending the notes now 📎
+25/03/2025, 10:27 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+25/03/2025, 10:29 - Ravi: Kal class hai kya?
+25/03/2025, 10:30 - Ravi: Count me in
+25/03/2025, 10:32 - Ravi: Sounds good 👍
+25/03/2025, 10:44 - Kabir: Haha 😂
+25/03/2025, 10:45 - Ravi: Count me in
+25/03/2025, 10:47 - Asha: Morning all ☀️
+25/03/2025, 10:49 - Ravi: Count me in
+25/03/2025, 20:45 - Asha: Reminder: viva on Monday 😬
+25/03/2025, 20:46 - Ravi: Yes
+25/03/2025, 20:47 - Asha: Let's meet at the canteen at 5 😄
+25/03/2025, 20:47 - Ravi: Which chapter?
+25/03/2025, 20:53 - Asha: Thank you so much 🙏
+25/03/2025, 20:53 - Ravi: Haan, 10 baje
+25/03/2025, 21:08 - Kabir: Anyone up?
+25/03/2025, 21:14 - Asha: Done with the ML assignment 🎉🎉
+25/03/2025, 21:14 - Ravi: Kal class hai kya?
+25/03/2025, 21:18 - Asha: Sending the notes now 📎
+25/03/2025, 21:20 - Asha: Reminder: viva on Monday 😬
+25/03/2025, 21:20 - Ravi: Yes
+26/03/2025, 13:04 - Ravi: Yes
+26/03/2025, 13:04 - Ravi: Yes
+26/03/2025, 13:05 - Asha: Who's free for a library session today? 📚
+26/03/2025, 13:10 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+26/03/2025, 13:20 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+26/03/2025, 13:22 - Asha: Let's meet at the canteen at 5 😄
+27/03/2025, 08:22 - Asha: Reminder: viva on Monday 😬
+27/03/2025, 08:23 - Asha: Sending the notes now 📎
+27/03/2025, 08:23 - Ravi: Which chapter?
+27/03/2025, 08:27 - Asha: Who's free for a library session today? 📚
+27/03/2025, 08:27 - Ravi: Yes
+27/03/2025, 08:47 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+27/03/2025, 08:47 - Ravi: Haan, 10 baje
+27/03/2025, 08:59 - Kabir: Good explainer https://www.youtube.com/watch?v=aircAruvnKk
+27/03/2025, 09:02 - Asha: Done with the ML assignment 🎉🎉
+27/03/2025, 09:02 - Ravi: Yes
+27/03/2025, 09:15 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+28/03/2025, 18:22 - Asha: Reminder: viva on Monday 😬
+28/03/2025, 18:35 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+28/03/2025, 18:40 - Asha: Let's meet at the canteen at 5 😄
+28/03/2025, 18:46 - Asha: Reminder: viva on Monday 😬
+28/03/2025, 18:48 - Asha: Great work team 🔥
+28/03/2025, 18:55 - Meera: I made a summary of chapters 3 to 5 with all the formulas, it should help for the exam
+28/03/2025, 18:56 - Asha: Morning all ☀️
+28/03/2025, 19:05 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+28/03/2025, 19:20 - Meera: The project demo went really well, the panel liked the confusion matrix part
+28/03/2025, 19:20 - Ravi: Sharing my screen in 2 min <This message was edited>
+28/03/2025, 19:40 - Meera: The project demo went really well, the panel liked the confusion matrix part
+28/03/2025, 19:42 - Ravi: Sharing my screen in 2 min
+28/03/2025, 02:47 - Kabir: Anyone up?
+28/03/2025, 02:48 - Ravi: Which chapter?
+28/03/2025, 03:07 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+28/03/2025, 03:09 - Asha: Sending the notes now 📎
+28/03/2025, 03:13 - Asha: Morning all ☀️
+28/03/2025, 03:15 - Ravi: Kal class hai kya?
+28/03/2025, 03:18 - Asha: Reminder: viva on Monday 😬
+28/03/2025, 03:36 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+29/03/2025, 08:47 - Asha: Sending the notes now 📎
+29/03/2025, 08:48 - Ravi: On it
+29/03/2025, 08:52 - Meera: I went through the gradient descent chapter again and I think the learning rate example in the notes has a small mistake in the second step, can someone check?
+29/03/2025, 08:54 - Ravi: Sounds good 👍
+29/03/2025, 08:55 - Ravi: Which chapter?
+29/03/2025, 08:56 - Ravi: Haan, 10 baje
+29/03/2025, 09:17 - Kabir: Haha 😂
+29/03/2025, 09:19 - Ravi: Haan, 10 baje
+29/03/2025, 09:19 - Ravi: Sounds good 👍
+29/03/2025, 09:19 - Ravi: Sounds good 👍
+29/03/2025, 09:20 - Asha: Great work team 🔥
+29/03/2025, 09:37 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+29/03/2025, 09:38 - Asha: Reminder: viva on Monday 😬
+29/03/2025, 09:39 - Asha: Thank you so much 🙏
+30/03/2025, 20:08 - Ravi: Sounds good 👍
+30/03/2025, 20:08 - Ravi: Kal class hai kya?
+30/03/2025, 20:18 - Meera: For the project demo we should show the data cleaning first, then the model, and keep the dashboard for the end because that is what people remember
+30/03/2025, 20:27 - Meera: The project demo went really well, the panel liked the confusion matrix part
+30/03/2025, 20:46 - Kabir: Still awake, finishing the report
+30/03/2025, 20:48 - Ravi: Haan, 10 baje
+30/03/2025, 22:15 - Ravi left
